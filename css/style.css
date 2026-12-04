@@ -576,3 +576,135 @@ body.is-locked { overflow: hidden; }
   html { scroll-behavior: auto; }
 }
 .stage__when b { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; margin-right: .7rem; border-radius: 50%; border: 1px solid rgba(199, 125, 137, .6); font-weight: 400; font-size: .78rem; color: #fff; }
+
+/* =========================================================
+   Celular: fonte mínima de 18px e layout centralizado
+   ========================================================= */
+@media (max-width: 768px) {
+  :root { --min: 1.125rem; }
+  body { font-size: var(--min); line-height: 1.6; text-align: center; }
+
+  /* ---- fonte mínima 18px ---- */
+  .btn, .btn--lg, .fab, .nav a,
+  .hero__kicker, .hero__lead, .hero__facts dt, .hero__facts dd, .hero__note,
+  .stages__head p, .stage__when, .stage p,
+  .index__name, .index__more p,
+  .tools__head p, .switch button, .dial__keys button, .dial__hint,
+  .readout__text, .readout__next strong, .readout__next span,
+  .age__label, .age__scale, .check, .chips li,
+  .rebuild__card p, .ticks li,
+  .about__role, .about__text > p, .values dd,
+  .note p, .faq__head p, .faq__qs button, .faq__at,
+  .final p, .final .final__place, .foot, .foot__legal,
+  .q__n, .q__sub, .q__err, .opt em, .opt small,
+  .field--sm input, .field--sm label, .summary, .fm__back, .done__text, .done__copy {
+    font-size: var(--min);
+  }
+  h3 { font-size: 1.25rem; }
+  .hero__line--sm { font-size: 1.25rem; }
+  .q__hi { font-size: 1.15rem; }
+  .stage__when b { width: 2.1rem; height: 2.1rem; font-size: var(--min); margin: 0; }
+  .brand__name small { display: none; }
+  .dial__arcs text { font-size: 23px; }
+  .about h2 { font-size: 1.3rem; }
+
+  /* ---- header e menu ---- */
+  .mnav { align-items: center; text-align: center; }
+  .mnav .btn { align-self: center; }
+
+  /* ---- hero ---- */
+  .hero { justify-items: center; }
+  .hero__text { display: flex; flex-direction: column; align-items: center; }
+  .hero__kicker { justify-content: center; }
+  .hero__kicker::before { display: none; }
+  .ruler { width: 100%; margin-inline: auto; }
+  .hero__actions { flex-direction: column; justify-content: center; width: 100%; gap: 1rem; }
+  .hero__actions .btn--solid { width: 100%; }
+  .hero__facts { justify-content: center; text-align: center; width: 100%; gap: 1.4rem 2rem; }
+  .hero__visual { width: 100%; }
+  .arch { inset: 0 5%; }
+  .oval { left: 0; width: 34%; }
+  .hero { padding-bottom: 6rem; }
+  .hero__visual { height: 100vw; max-height: 460px; }
+  .hero__note { left: 0; right: 0; top: auto; bottom: -4rem; justify-content: center; background: none; backdrop-filter: none; padding: 0; }
+
+  /* ---- fases ---- */
+  .stages__head { align-items: center; text-align: center; }
+  .stage__body { text-align: center; }
+  .stage__when { display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+  .stage p { margin-inline: auto; }
+  .stages__track { padding-inline: 7vw; gap: 4vw; scroll-padding-inline: 7vw; }
+  .stage { flex-basis: 86vw; scroll-snap-align: center; }
+
+  /* ---- cuidados ---- */
+  .care__intro p { margin-inline: auto; }
+  .index__row { display: flex; flex-direction: column; align-items: center; gap: .9rem; text-align: center; }
+  .index__row:hover .index__name { transform: none; }
+  .index__plus { justify-self: center; }
+  .index__more p { padding: 0 0 1.6rem; margin-inline: auto; }
+
+  /* ---- exames ---- */
+  .tools__head { justify-items: center; text-align: center; }
+  .tools__head p { margin-inline: auto; }
+  .switch button { line-height: 1.3; padding-block: .8rem; }
+  .readout { text-align: center; }
+  .readout__num { position: static; display: block; margin-bottom: .6rem; }
+  .readout__title { max-width: none; }
+  .readout__next { border-left: 0; border-top: 2px solid var(--rosa); border-radius: 0 0 14px 14px; justify-items: center; }
+  .readout .btn { white-space: normal; }
+  .age__label { text-align: center; }
+  .check { flex-direction: column; align-items: center; text-align: center; gap: .7rem; }
+  .chips li { flex-direction: column; align-items: center; gap: .2rem; text-align: center; }
+  .chips li b { min-width: 0; }
+
+  /* ---- reconstrução ---- */
+  .rebuild__card { text-align: center; }
+  .ticks li { padding-left: 0; }
+  .ticks li::before { position: static; display: block; margin: 0 auto .5rem; }
+  .rebuild__card .btn { white-space: normal; }
+
+  /* ---- sobre ---- */
+  .about { justify-items: center; }
+  .about__img { margin-inline: auto; width: 100%; }
+  .about__text > p { margin-inline: auto; }
+  .values { text-align: center; }
+
+  /* ---- além ---- */
+  .note { text-align: center; }
+
+  /* ---- dúvidas ---- */
+  .faq__head { align-items: center; text-align: center; }
+  .faq__qs button { text-align: center; }
+  .faq__a { text-align: center; }
+
+  /* ---- final e rodapé ---- */
+  .final .btn { white-space: normal; }
+  .foot { justify-items: center; text-align: center; padding-bottom: 6.5rem; }
+  .foot__brand { flex-direction: column; align-items: center; }
+  .foot__links { justify-content: center; }
+
+  /* ---- formulário ---- */
+  .q legend { text-align: center; margin-inline: auto; }
+  .q__n, .q__hi { text-align: center; }
+  .field { margin-inline: auto; }
+  .field input { text-align: center; }
+  .field label { left: 0; right: 0; text-align: center; transform-origin: center top; }
+  .opts--list, .opts--grid { margin-inline: auto; }
+  .opt > span { padding: 1.05rem 1.2rem; align-items: center; text-align: center; }
+  .opt > span::before { display: none; }
+  .opts--pills { justify-content: center; }
+  .q__sub, .q__err { text-align: center; }
+  .summary { grid-template-columns: 1fr; text-align: center; margin-inline: auto; gap: .1rem; }
+  .summary dd { margin-bottom: .6rem; }
+  .fm__nav { flex-direction: column-reverse; gap: .6rem; }
+  .fm__nav .fm__next { width: 100%; }
+  .done__actions { flex-direction: column; align-items: center; width: 100%; }
+  .done__actions .btn--solid { width: 100%; }
+  .check__box { flex: none; width: 1.35rem; height: 1.35rem; }
+  .field input { padding-top: 2.1rem; }
+  .field label { font-size: var(--min); top: 2.1rem; }
+  .field input:focus + label, .field input:not(:placeholder-shown) + label,
+  .field--sm input:focus + label, .field--sm input:not(:placeholder-shown) + label { transform: translateY(-1.9rem); }
+  .field--sm input { padding-top: 2rem; }
+  .field--sm label { top: 2rem; }
+}
